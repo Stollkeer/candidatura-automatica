@@ -1,6 +1,6 @@
 ---
 name: candidatura-automatica
-description: Use when a job seeker in Brazil wants their coding agent to run a job-application campaign for them on Windows - find openings on company career sites and public feeds (Gupy, InHire, Pandapé/InfoJobs, empregos.com.br, Workday, Greenhouse, Lever, Ashby, SmartRecruiters), build their CV in Portuguese and English, fill and submit application forms in their own Chrome, write cover letters and free-text answers from their real facts, read confirmation codes from Gmail and keep a log of every application.
+description: Use when a job seeker in Brazil wants their agentic AI (Claude Code, Codex, Gemini CLI, Cursor, Copilot or any agent that runs commands) to run a job-application campaign for them on Windows - find openings on company career sites and public feeds (Gupy, InHire, Pandapé/InfoJobs, empregos.com.br, Workday, Greenhouse, Lever, Ashby, SmartRecruiters), build their CV in Portuguese and English, fill and submit application forms in their own Chrome, write cover letters and free-text answers from their real facts, read confirmation codes from Gmail and keep a log of every application.
 ---
 
 # Candidatura Automática (auto-apply kit for Brazil)

@@ -1,6 +1,6 @@
 # Candidatura Automática: comece aqui
 
-Um kit para o seu agente de IA (Claude Code ou Codex) procurar vagas e se candidatar por você, no seu computador,
+Um kit para **qualquer IA agêntica** (Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf...) procurar vagas e se candidatar por você, no seu computador,
 com os seus dados e do seu jeito. Ele busca vagas direto nos sites das empresas, preenche os formulários no seu
 Chrome, escreve as cartas e respostas com fatos reais seus, monta o seu currículo em português e inglês e anota cada
 candidatura enviada.
@@ -32,7 +32,7 @@ Você continua no controle: logins, CAPTCHAs, testes, vídeos e qualquer mensage
 | Google Chrome | onde as candidaturas são feitas, com os seus logins |
 | Firefox | para o agente ler os códigos de confirmação no seu Gmail |
 | Uma conta Gmail | onde chegam os e-mails das candidaturas |
-| Claude Code ou Codex | o agente que trabalha (assinatura paga do Claude ou do ChatGPT) |
+| Uma IA agêntica | o agente que trabalha: qualquer IA que rode comandos no seu computador. Serve a assinatura que você já tem: Claude (Claude Code), ChatGPT (Codex), Google (Gemini CLI), GitHub Copilot, Cursor, Windsurf |
 | Microsoft Word (opcional) | para gerar o PDF do currículo; sem ele, você salva o PDF à mão |
 
 O Python e o resto o próprio instalador baixa.
@@ -67,7 +67,7 @@ O Python e o resto o próprio instalador baixa.
    - **Como trabalhamos:** as autorizações (candidatar em seu nome, criar contas em sites de vagas, usar códigos do
      seu e-mail, mandar candidaturas por e-mail). O que você não marcar, ele não faz.
 2. Coloque o seu currículo atual (PDF ou Word) na pasta `cv\`.
-3. Abra o Claude Code (ou o Codex) dentro da pasta do kit e diga:
+3. Abra a sua IA agêntica dentro da pasta do kit e diga:
    > Leia o SKILL.md e o AGENTS.md e siga prompts/01_ONBOARD.md.
 
    Ele lê a ficha e o CV, monta o seu perfil, ajusta a busca para a sua cidade e as suas áreas, e manda **uma
@@ -100,7 +100,7 @@ ideia (outra cidade, só remoto), diga ao agente e ele ajusta `feeds/filters.jso
 ## 5. Privacidade e segurança
 
 - **Os seus dados ficam guardados só no seu computador**, na pasta `config\`. Eles saem dali para os formulários das
-  vagas e para o agente de IA que você usa (Claude ou ChatGPT), que lê os dados para trabalhar, como em qualquer
+  vagas e para a IA que você usa, que lê os dados para trabalhar, como em qualquer
   conversa com ele. O kit não manda nada para mais ninguém.
 - **CPF nunca é salvo.** O agente pede só quando um formulário exige, e ele passa direto para o formulário.
 - **Senhas** de sites de vagas ficam no Gerenciador de Credenciais do Windows, nunca em arquivo.
@@ -130,7 +130,7 @@ fica guardada para as próximas vezes.
 **Quantas candidaturas por dia?** Depende de quantas vagas boas existem para o seu perfil. Na prática, de 5 a 20 por
 sessão.
 
-**Quanto custa para rodar?** O kit não cobra nada por uso. Você paga só a assinatura do seu agente (Claude ou ChatGPT).
+**Quanto custa para rodar?** O kit não cobra nada por uso. Você usa a assinatura de IA que já tem (Claude, ChatGPT, Gemini, Copilot, Cursor...).
 
 **Uma vaga pediu teste ou vídeo. E agora?** Ele prepara anotações para você e coloca o link na lista "esperando por
 você". Fazer o teste é com você.

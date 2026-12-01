@@ -1,6 +1,6 @@
 # Prompt 03: application session
 
-Say to your agent (Claude Code, Codex...): "Read AGENTS.md, docs/PLAYBOOK.md and docs/ATS_NOTES.md, then follow prompts/03_APPLY.md. Target: N applications."
+Say to your agentic AI (Claude Code, Codex, Gemini CLI, Cursor, Copilot...): "Read AGENTS.md, docs/PLAYBOOK.md and docs/ATS_NOTES.md, then follow prompts/03_APPLY.md. Target: N applications."
 
 ---
 

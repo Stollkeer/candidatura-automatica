@@ -1,6 +1,6 @@
 # Prompt 01: onboard the candidate (filled form + CV -> config/)
 
-Say to your agent (Claude Code, Codex...): "Read AGENTS.md, then follow prompts/01_ONBOARD.md."
+Say to your agentic AI (Claude Code, Codex, Gemini CLI, Cursor, Copilot...): "Read AGENTS.md, then follow prompts/01_ONBOARD.md."
 
 ---
 

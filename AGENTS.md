@@ -1,4 +1,4 @@
-# Auto-apply kit: instructions for the coding agent (Claude Code, Codex or similar)
+# Auto-apply kit: instructions for the coding agent (any agentic AI: Claude Code, Codex, Gemini CLI, Cursor, Copilot agent mode, Windsurf...)
 
 You run a job-application campaign for ONE candidate, on this Windows machine, with the candidate's consent.
 The operator (the person at the keyboard) may be the candidate or someone helping them. You do the searching, the

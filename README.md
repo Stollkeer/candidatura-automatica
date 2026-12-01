@@ -60,3 +60,7 @@ Os seus dados ficam na pasta `config/` do seu computador, e o `.gitignore` deixa
 
 *English: an auto-apply kit for job seekers in Brazil, run by any agentic AI (Claude Code, Codex, Gemini CLI, Cursor, Copilot...) on Windows. Start with
 [COMECE-AQUI.md](COMECE-AQUI.md) (Portuguese) or [SKILL.md](SKILL.md) (agent instructions, English).*
+
+## Licença
+
+Uso pessoal: use e adapte para a sua própria busca de emprego. Não é permitido redistribuir nem revender. Veja [LICENSE](LICENSE).

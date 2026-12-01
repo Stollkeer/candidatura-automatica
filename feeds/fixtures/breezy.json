@@ -1,0 +1,149 @@
+[
+ {
+  "id": "b09aa2985fa1",
+  "friendly_id": "b09aa2985fa1-accountant",
+  "name": "Accountant",
+  "url": "https://veta-virtual-inc.breezy.hr/p/b09aa2985fa1-accountant",
+  "published_date": "2026-10-30T22:05:02.500Z",
+  "type": {
+   "id": "fullTime",
+   "name": "Full-Time"
+  },
+  "location": {
+   "id": "ddbb8876fcb9",
+   "country": {
+    "id": "worldwide",
+    "name": "Worldwide"
+   },
+   "primary": true,
+   "is_remote": true,
+   "remote_details": {
+    "value": "remote",
+    "label": "Fully remote, no location restrictions"
+   },
+   "name": "Worldwide"
+  },
+  "department": null,
+  "salary": "",
+  "company": {
+   "name": "Veta Virtual",
+   "logo_url": null,
+   "friendly_id": "veta-virtual-inc",
+   "isMultipleLocationsEnabled": true
+  },
+  "locations": [
+   {
+    "id": "ddbb8876fcb9",
+    "country": {
+     "id": "worldwide",
+     "name": "Worldwide"
+    },
+    "primary": true,
+    "is_remote": true,
+    "remote_details": {
+     "value": "remote",
+     "label": "Fully remote, no location restrictions"
+    },
+    "name": "Worldwide"
+   }
+  ]
+ },
+ {
+  "id": "807ac0863262",
+  "friendly_id": "807ac0863262-accounting-manager",
+  "name": "Accounting Manager",
+  "url": "https://veta-virtual-inc.breezy.hr/p/807ac0863262-accounting-manager",
+  "published_date": "2026-11-18T18:02:37.560Z",
+  "type": {
+   "id": "fullTime",
+   "name": "Full-Time"
+  },
+  "location": {
+   "id": "9b6478be6733",
+   "country": {
+    "id": "worldwide",
+    "name": "Worldwide"
+   },
+   "primary": true,
+   "is_remote": true,
+   "remote_details": {
+    "value": "remote",
+    "label": "Fully remote, no location restrictions"
+   },
+   "name": "Worldwide"
+  },
+  "department": "",
+  "salary": "",
+  "company": {
+   "name": "Veta Virtual",
+   "logo_url": null,
+   "friendly_id": "veta-virtual-inc",
+   "isMultipleLocationsEnabled": true
+  },
+  "locations": [
+   {
+    "id": "9b6478be6733",
+    "country": {
+     "id": "worldwide",
+     "name": "Worldwide"
+    },
+    "primary": true,
+    "is_remote": true,
+    "remote_details": {
+     "value": "remote",
+     "label": "Fully remote, no location restrictions"
+    },
+    "name": "Worldwide"
+   }
+  ]
+ },
+ {
+  "id": "77ce67c7a606",
+  "friendly_id": "77ce67c7a606-chief-of-staff-executive-operations",
+  "name": "Chief of Staff & Executive Operations",
+  "url": "https://veta-virtual-inc.breezy.hr/p/77ce67c7a606-chief-of-staff-executive-operations",
+  "published_date": "2026-10-29T14:13:12.252Z",
+  "type": {
+   "id": "fullTime",
+   "name": "Full-Time"
+  },
+  "location": {
+   "id": "9b6478be6733",
+   "country": {
+    "id": "worldwide",
+    "name": "Worldwide"
+   },
+   "primary": true,
+   "is_remote": true,
+   "remote_details": {
+    "value": "remote",
+    "label": "Fully remote, no location restrictions"
+   },
+   "name": "Worldwide"
+  },
+  "department": "",
+  "salary": "",
+  "company": {
+   "name": "Veta Virtual",
+   "logo_url": null,
+   "friendly_id": "veta-virtual-inc",
+   "isMultipleLocationsEnabled": true
+  },
+  "locations": [
+   {
+    "id": "9b6478be6733",
+    "country": {
+     "id": "worldwide",
+     "name": "Worldwide"
+    },
+    "primary": true,
+    "is_remote": true,
+    "remote_details": {
+     "value": "remote",
+     "label": "Fully remote, no location restrictions"
+    },
+    "name": "Worldwide"
+   }
+  ]
+ }
+]

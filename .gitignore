@@ -1,0 +1,26 @@
+# Dados pessoais do candidato (gerados no onboarding): nunca versionar
+config/*
+!config/*.example.json
+drafts/
+pipeline/review/
+cv/*.json
+!cv/cv.example.json
+cv/*.docx
+cv/*.pdf
+data/logs/
+data/*.jsonl
+forms/*preenchid*
+*.local.*
+.env
+
+# Saídas do monitor de vagas
+feeds/out/
+feeds/seen.json
+feeds/last_run.json
+
+# Python / sistema
+__pycache__/
+*.pyc
+.venv/
+*.bak*
+Thumbs.db

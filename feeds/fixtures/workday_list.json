@@ -1,0 +1,34 @@
+{
+ "total": 9,
+ "jobPostings": [
+  {
+   "title": "Service Delivery Coordinator - Completions",
+   "externalPath": "/job/BR-RJ-RIO-DE-JANEIRO-VENTURA-AV-REPUBLICA-DO-CHILE-330/Service-Delivery-Coordinator---Completions_R170306",
+   "locationsText": "BR-RJ-RIO DE JANEIRO-VENTURA-AV REPUBLICA DO CHILE 330",
+   "postedOn": "Posted Yesterday",
+   "bulletFields": [
+    "R170306"
+   ]
+  },
+  {
+   "title": "Lead Engineer, Mechanical, Product Design and Engineering (Completion Products)",
+   "externalPath": "/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Lead-Engineer--Mechanical--Product-Design-and-Engineering_R163871",
+   "locationsText": "BR-RJ-RIO DE JANEIRO-RETIC-ILHA DO FUNDAO, R.36, 2757",
+   "postedOn": "Posted Today",
+   "bulletFields": [
+    "R163871"
+   ]
+  },
+  {
+   "title": "Sr. Subsea Well Access & Intervention Engineer",
+   "externalPath": "/job/BR-RJ-RIO-DE-JANEIRO-RETIC-ILHA-DO-FUNDAO-R36-2757/Sr-Subsea-Well-Access---Intervention-Engineer_R166386",
+   "locationsText": "BR-RJ-RIO DE JANEIRO-RETIC-ILHA DO FUNDAO, R.36, 2757",
+   "postedOn": "Posted 30 Days Ago",
+   "bulletFields": [
+    "R166386"
+   ]
+  }
+ ],
+ "facets": [],
+ "userAuthenticated": false
+}

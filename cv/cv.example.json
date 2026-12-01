@@ -1,0 +1,29 @@
+{
+  "_help": "Copy to cv/cv_pt.json and cv/cv_en.json. Written by the agent following prompts/02_CV.md, from the candidate's facts only. file_name is what recruiters see: keep it neutral (name only, no target role).",
+  "file_name": "Curriculo Maria Exemplo",
+  "author": "Maria Exemplo da Silva",
+  "doc_title": "Maria Exemplo da Silva - Currículo",
+  "doc_keywords": "compras, suprimentos, negociação com fornecedores, SAP MM, Excel, Power BI",
+  "name": "MARIA EXEMPLO DA SILVA",
+  "title": "Analista de Compras | Suprimentos, Negociação e Análise de Dados",
+  "contact": "Rio de Janeiro, RJ | +55 21 99999-0000 | maria.exemplo@gmail.com | linkedin.com/in/maria-exemplo",
+  "headings": {"summary": "Resumo", "experience": "Experiência", "projects": "Projetos", "education": "Formação",
+               "languages": "Idiomas", "skills": "Competências"},
+  "summary": "Analista de compras com seis anos em suprimentos industriais. Negocio contratos anuais com fornecedores de materiais indiretos e mantenho o processo de pedidos no SAP MM. Em 2024 reduzi o custo médio da carteira em 8% sem trocar fornecedores críticos.",
+  "jobs": [
+    {"title": "Analista de Compras", "line": "Empresa Atual Ltda | Rio de Janeiro, RJ | mar 2022 - atual", "context": "",
+     "bullets": [
+       "Negociei contratos anuais com 40 fornecedores de materiais indiretos para três unidades; custo médio 8% menor em 2024.",
+       "Montei no Power BI o painel de prazos de entrega por fornecedor, usado na reunião semanal de suprimentos."
+     ]},
+    {"title": "Assistente de Suprimentos", "line": "Empresa Anterior S.A. | Duque de Caxias, RJ | fev 2019 - fev 2022", "context": "",
+     "bullets": ["Cotações, pedidos e acompanhamento de entregas para a manutenção, cerca de 120 pedidos por mês."]}
+  ],
+  "projects": [],
+  "education": [["Bacharelado em Administração", "Universidade Exemplo (UEX) | 2018"]],
+  "languages": "Português (nativo), inglês (intermediário, B2), espanhol (básico)",
+  "skills": [
+    ["Compras e suprimentos", "Negociação com fornecedores, cotações, contratos anuais, SAP MM, curva ABC"],
+    ["Dados", "Excel (tabelas dinâmicas, PROCV, Power Query), Power BI"]
+  ]
+}

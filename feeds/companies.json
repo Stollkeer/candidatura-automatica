@@ -1,0 +1,1053 @@
+[
+ {
+  "name": "Labelbox",
+  "ats": "greenhouse",
+  "slug": "labelbox",
+  "notes": "Greenhouse board",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 13
+ },
+ {
+  "name": "Binance",
+  "ats": "greenhouse",
+  "slug": "binance",
+  "notes": "LATAM strategy/ops",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 226
+ },
+ {
+  "name": "Power Digital Marketing",
+  "ats": "greenhouse",
+  "slug": "powerdigitalmarketing",
+  "notes": "Greenhouse board",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 239
+ },
+ {
+  "name": "Stone",
+  "ats": "greenhouse",
+  "slug": "stone",
+  "notes": "guessed slug; board owner unconfirmed",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 300
+ },
+ {
+  "name": "XP Inc",
+  "ats": "greenhouse",
+  "slug": "xpinc",
+  "notes": "guessed slug",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 109
+ },
+ {
+  "name": "VTEX",
+  "ats": "greenhouse",
+  "slug": "vtex",
+  "notes": "guessed slug",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 31
+ },
+ {
+  "name": "SERES",
+  "ats": "greenhouse",
+  "slug": "seres",
+  "notes": "guessed slug",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 4
+ },
+ {
+  "name": "Braskem",
+  "ats": "greenhouse",
+  "slug": "braskem",
+  "notes": "guessed slug",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 16
+ },
+ {
+  "name": "Appen",
+  "ats": "lever",
+  "slug": "appen-2",
+  "notes": "LATAM ops roles",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 18
+ },
+ {
+  "name": "Valdera",
+  "ats": "lever",
+  "slug": "valdera",
+  "notes": "Lever board",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 11
+ },
+ {
+  "name": "Zippi",
+  "ats": "lever",
+  "slug": "zippi",
+  "notes": "Lever board",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 4
+ },
+ {
+  "name": "Kraken",
+  "ats": "ashby",
+  "slug": "kraken.com",
+  "notes": "Ashby board",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 93
+ },
+ {
+  "name": "Blacksmith Agency",
+  "ats": "ashby",
+  "slug": "Blacksmith Agency",
+  "notes": "Ashby board",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 13
+ },
+ {
+  "name": "Excelerate Energy",
+  "ats": "ashby",
+  "slug": "excelerate",
+  "notes": "Rio energy cluster; guessed slug, confirm owner",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 5
+ },
+ {
+  "name": "Nubank",
+  "ats": "ashby",
+  "slug": "nubank",
+  "notes": "guessed slug",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 111
+ },
+ {
+  "name": "Pearl Talent",
+  "ats": "workable",
+  "slug": "pearltalent",
+  "notes": "remote EA / ops roles",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 310
+ },
+ {
+  "name": "Creative Chaos",
+  "ats": "workable",
+  "slug": "creativechaos",
+  "notes": "workable",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 217
+ },
+ {
+  "name": "FreedUp",
+  "ats": "workable",
+  "slug": "freedup",
+  "notes": "remote executive assistants",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 133
+ },
+ {
+  "name": "DOF",
+  "ats": "workable",
+  "slug": "dof",
+  "notes": "guessed slug; offshore vessels; board owner unconfirmed",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 88
+ },
+ {
+  "name": "Cogna",
+  "ats": "workable",
+  "slug": "cogna",
+  "notes": "guessed slug",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 3
+ },
+ {
+  "name": "Applaudo",
+  "ats": "smartrecruiters",
+  "slug": "Applaudo",
+  "notes": "api.smartrecruiters.com robots.txt disallows generic agents, so the fetcher is skipped by design",
+  "verified": false,
+  "verified_at": "2026-11-22",
+  "last_count": 0,
+  "disabled": "2026-11-22: api.smartrecruiters.com robots.txt now disallows all bots except LinkedInBot"
+ },
+ {
+  "name": "Platinum Edge Tutoring",
+  "ats": "smartrecruiters",
+  "slug": "PlatinumEdgeTutoring",
+  "notes": "robots.txt blocks api.smartrecruiters.com for generic agents",
+  "verified": false,
+  "verified_at": "2026-11-22",
+  "last_count": 0,
+  "disabled": "2026-11-22: api.smartrecruiters.com robots.txt now disallows all bots except LinkedInBot"
+ },
+ {
+  "name": "Baker Hughes",
+  "ats": "workday",
+  "tenant": "bakerhughes",
+  "wd": "wd5",
+  "site": "BakerHughes",
+  "search": [
+   "Brazil",
+   "Rio de Janeiro"
+  ],
+  "notes": "Rio/Macae energy",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 11
+ },
+ {
+  "name": "Equinor",
+  "ats": "workday",
+  "tenant": "equinor",
+  "wd": "wd3",
+  "site": "EQNR",
+  "search": [
+   "Brazil",
+   "Rio de Janeiro"
+  ],
+  "notes": "Workday",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 0
+ },
+ {
+  "name": "GE Vernova",
+  "ats": "workday",
+  "tenant": "gevernova",
+  "wd": "wd5",
+  "site": "Vernova_ExternalSite",
+  "search": [
+   "Brazil",
+   "Rio de Janeiro"
+  ],
+  "notes": "Workday",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 9
+ },
+ {
+  "name": "Shell",
+  "ats": "workday",
+  "tenant": "shell",
+  "wd": "wd3",
+  "site": "ShellCareers",
+  "search": [
+   "Brazil",
+   "Rio de Janeiro"
+  ],
+  "notes": "Workday",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 1
+ },
+ {
+  "name": "Pierre Fabre",
+  "ats": "workday",
+  "tenant": "pierrefabre",
+  "wd": "wd3",
+  "site": "External_Career_Site",
+  "search": [
+   "Brazil",
+   "Rio de Janeiro"
+  ],
+  "notes": "cosmetics/derma",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 9
+ },
+ {
+  "name": "Veta Virtual",
+  "ats": "breezy",
+  "slug": "veta-virtual-inc",
+  "notes": "remote ops",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 19
+ },
+ {
+  "name": "There is Talent",
+  "ats": "breezy",
+  "slug": "there-is-talent",
+  "notes": "remote ops",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 7
+ },
+ {
+  "name": "American Pet",
+  "ats": "pandape",
+  "slug": "americanpet",
+  "notes": "Pandapé",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 20
+ },
+ {
+  "name": "NetSource",
+  "ats": "pandape",
+  "slug": "netsource",
+  "notes": "Pandapé",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 20
+ },
+ {
+  "name": "SFERA Multifranquias",
+  "ats": "pandape",
+  "slug": "sferamultifranquias",
+  "notes": "Pandapé",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 20
+ },
+ {
+  "name": "Boticario",
+  "ats": "gupy",
+  "slug": "grupoboticario",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 251
+ },
+ {
+  "name": "Prio",
+  "ats": "gupy",
+  "slug": "prio",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 9
+ },
+ {
+  "name": "Wilson Sons",
+  "ats": "gupy",
+  "slug": "wilsonsons",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 41
+ },
+ {
+  "name": "Ocyan",
+  "ats": "gupy",
+  "slug": "ocyan",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 9
+ },
+ {
+  "name": "Petronas",
+  "ats": "gupy",
+  "slug": "petronas",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 6
+ },
+ {
+  "name": "Brava Energia",
+  "ats": "gupy",
+  "slug": "bravaenergia",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 23
+ },
+ {
+  "name": "Vibra Energia",
+  "ats": "gupy",
+  "slug": "vibraenergia",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 48
+ },
+ {
+  "name": "Eletrobras",
+  "ats": "gupy",
+  "slug": "eletrobras",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": false,
+  "verified_at": "2026-11-22",
+  "last_count": 0,
+  "disabled": "2026-11-22: eletrobras.gupy.io is an old 'Page Outsourcing 2023' page with 0 jobs; no Eletrobras page found on portal.gupy.io"
+ },
+ {
+  "name": "Supergasbras",
+  "ats": "gupy",
+  "slug": "supergasbras",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 57
+ },
+ {
+  "name": "Ipiranga",
+  "ats": "gupy",
+  "slug": "ipiranga",
+  "notes": "Gupy career page (energy cluster)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 24
+ },
+ {
+  "name": "V.tal",
+  "ats": "gupy",
+  "slug": "vtal",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 21
+ },
+ {
+  "name": "Globo",
+  "ats": "gupy",
+  "slug": "globo",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 19
+ },
+ {
+  "name": "PagBank",
+  "ats": "gupy",
+  "slug": "pagseguro",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 912
+ },
+ {
+  "name": "Senac",
+  "ats": "gupy",
+  "slug": "senac",
+  "notes": "Gupy career page",
+  "verified": false,
+  "verified_at": "2026-11-22",
+  "last_count": 0,
+  "disabled": "2026-11-22: senac.gupy.io is a 'Teste' page; only Senac MG is on Gupy (not Rio)"
+ },
+ {
+  "name": "Azzas 2154 (Grupo Soma)",
+  "ats": "gupy",
+  "slug": "azzasfashion",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 47
+ },
+ {
+  "name": "Konecta Brasil",
+  "ats": "gupy",
+  "slug": "konecta",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 6
+ },
+ {
+  "name": "Grupo Iter",
+  "ats": "gupy",
+  "slug": "grupoiter",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 20
+ },
+ {
+  "name": "DaVita Corporativo",
+  "ats": "gupy",
+  "slug": "davitacorporativo",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 5
+ },
+ {
+  "name": "Page Outsourcing",
+  "ats": "gupy",
+  "slug": "pageoutsourcingbr",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 35
+ },
+ {
+  "name": "Helppi",
+  "ats": "gupy",
+  "slug": "helppi",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 5
+ },
+ {
+  "name": "Stone",
+  "ats": "gupy",
+  "slug": "stone",
+  "notes": "Gupy career page",
+  "verified": false,
+  "verified_at": "2026-11-22",
+  "last_count": 0,
+  "disabled": "2026-11-22: Stone posts on Greenhouse (slug stone, 300 jobs); the Gupy page is empty"
+ },
+ {
+  "name": "Ambev",
+  "ats": "gupy",
+  "slug": "ambev",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 320
+ },
+ {
+  "name": "Mondelez",
+  "ats": "gupy",
+  "slug": "mondelez",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 7
+ },
+ {
+  "name": "Rede D'Or",
+  "ats": "gupy",
+  "slug": "rededor",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 2144
+ },
+ {
+  "name": "Renner",
+  "ats": "gupy",
+  "slug": "renner",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 140
+ },
+ {
+  "name": "Grupo Reserva",
+  "ats": "gupy",
+  "slug": "reserva",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 9
+ },
+ {
+  "name": "Casas Bahia",
+  "ats": "gupy",
+  "slug": "viavarejo",
+  "notes": "Gupy career page",
+  "verified": false,
+  "verified_at": "2026-11-22",
+  "last_count": 0,
+  "disabled": "2026-11-22: viavarejo.gupy.io is a 'zLoja' test page; no Casas Bahia page on portal.gupy.io"
+ },
+ {
+  "name": "Vivo",
+  "ats": "gupy",
+  "slug": "vivo",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 73
+ },
+ {
+  "name": "Stefanini",
+  "ats": "gupy",
+  "slug": "stefanini",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 195
+ },
+ {
+  "name": "Sicredi",
+  "ats": "gupy",
+  "slug": "sicredi",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 798
+ },
+ {
+  "name": "Petz",
+  "ats": "gupy",
+  "slug": "petz",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 465
+ },
+ {
+  "name": "Cogna",
+  "ats": "gupy",
+  "slug": "cogna",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 228
+ },
+ {
+  "name": "CSN",
+  "ats": "gupy",
+  "slug": "csn",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 55
+ },
+ {
+  "name": "Suzano",
+  "ats": "gupy",
+  "slug": "suzano",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 72
+ },
+ {
+  "name": "Eurofarma",
+  "ats": "gupy",
+  "slug": "eurofarma",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 53
+ },
+ {
+  "name": "Granado",
+  "ats": "gupy",
+  "slug": "granado",
+  "notes": "Gupy career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 94
+ },
+ {
+  "name": "BRQ",
+  "ats": "inhire",
+  "slug": "brq",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 40
+ },
+ {
+  "name": "Semantix",
+  "ats": "inhire",
+  "slug": "semantix",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 27
+ },
+ {
+  "name": "Conta Azul",
+  "ats": "inhire",
+  "slug": "contaazul",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 13
+ },
+ {
+  "name": "Contabilizei",
+  "ats": "inhire",
+  "slug": "contabilizei",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 56
+ },
+ {
+  "name": "Deloitte",
+  "ats": "inhire",
+  "slug": "deloitte",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 167
+ },
+ {
+  "name": "Indicium",
+  "ats": "inhire",
+  "slug": "indicium",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 18
+ },
+ {
+  "name": "INTERA",
+  "ats": "inhire",
+  "slug": "intera",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 6
+ },
+ {
+  "name": "Pantheon",
+  "ats": "inhire",
+  "slug": "pantheon",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 97
+ },
+ {
+  "name": "Natura",
+  "ats": "inhire",
+  "slug": "naturaeco",
+  "notes": "InHire career page (cosmetics group)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 1
+ },
+ {
+  "name": "Grupo Boticario",
+  "ats": "inhire",
+  "slug": "grupoboticario",
+  "notes": "InHire career page (cosmetics group)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 2
+ },
+ {
+  "name": "Grupo Profarma",
+  "ats": "inhire",
+  "slug": "grupoprofarma",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 10
+ },
+ {
+  "name": "Winnin",
+  "ats": "inhire",
+  "slug": "winnin",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 5
+ },
+ {
+  "name": "Bradesco",
+  "ats": "inhire",
+  "slug": "bradesco",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 1
+ },
+ {
+  "name": "Magalu",
+  "ats": "inhire",
+  "slug": "magalu",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 4
+ },
+ {
+  "name": "Dafiti",
+  "ats": "inhire",
+  "slug": "dafiti",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 21
+ },
+ {
+  "name": "Cielo",
+  "ats": "inhire",
+  "slug": "cielo",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 20
+ },
+ {
+  "name": "Sicredi",
+  "ats": "inhire",
+  "slug": "sicredi",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 4
+ },
+ {
+  "name": "XP",
+  "ats": "inhire",
+  "slug": "xp",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 19
+ },
+ {
+  "name": "Raia Drogasil",
+  "ats": "inhire",
+  "slug": "raiadrogasil",
+  "notes": "InHire career page",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 4
+ },
+ {
+  "name": "Wella Company",
+  "ats": "datarow",
+  "base": "https://careers.wella.com",
+  "search": [
+   "Brazil",
+   "Rio de Janeiro"
+  ],
+  "notes": "Radancy/TalentBrew; careers.wella.com Brazil search; 'RJ, BR' rows are Rio",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 22
+ },
+ {
+  "name": "Gupy portal (search)",
+  "ats": "gupy_portal",
+  "terms": [
+   "compras",
+   "comprador",
+   "suprimentos",
+   "supply chain",
+   "logística",
+   "planejamento de demanda",
+   "recrutador",
+   "recrutamento e seleção",
+   "talent acquisition",
+   "analista de dados",
+   "business intelligence",
+   "automação",
+   "melhoria contínua",
+   "assistente executiva",
+   "chief of staff",
+   "analista de processos",
+   "operações"
+  ],
+  "states": [
+   "Rio de Janeiro",
+   ""
+  ],
+  "pages": 2,
+  "notes": "portal.gupy.io job-search SSR, term x (state=Rio de Janeiro | remote); real job URLs on company subdomains",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 410
+ },
+ {
+  "name": "Bristow Group",
+  "ats": "workday",
+  "tenant": "bristow",
+  "wd": "wd1",
+  "site": "Careers",
+  "search": [
+   "Brazil",
+   "Rio de Janeiro"
+  ],
+  "notes": "helicopters, Macae/Rio; found by tenant probe",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 8
+ },
+ {
+  "name": "Himalayas (aggregator)",
+  "ats": "himalayas",
+  "terms": [
+   "procurement",
+   "purchasing",
+   "supply chain",
+   "recruiter",
+   "talent acquisition",
+   "executive assistant",
+   "chief of staff",
+   "automation",
+   "data analyst",
+   "operations analyst"
+  ],
+  "notes": "himalayas.app/jobs/api/search country=Brazil, page 1 only (robots)",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 171
+ },
+ {
+  "name": "Jobicy (aggregator)",
+  "ats": "jobicy",
+  "geos": [
+   "latam",
+   "brazil"
+  ],
+  "notes": "jobicy.com/api/v2 latam+brazil geo feeds",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 65
+ },
+ {
+  "name": "L'Oréal Brasil",
+  "ats": "unknown",
+  "notes": "careers.loreal.com (own site; apply via careers-apply.loreal.com)",
+  "verified": null
+ },
+ {
+  "name": "Avon (Natura group)",
+  "ats": "unknown",
+  "notes": "careers via Natura (InHire naturaeco); not separately identified",
+  "verified": null
+ },
+ {
+  "name": "Coty",
+  "ats": "unknown",
+  "notes": "Workday tenant not identified",
+  "verified": null
+ },
+ {
+  "name": "Petrobras",
+  "ats": "unknown",
+  "notes": "no Gupy/Workday board found; suppliers (Gi Group, Technip clients) post on InfoJobs",
+  "verified": null
+ },
+ {
+  "name": "Karoon Energy",
+  "ats": "unknown",
+  "notes": "careers page not identified",
+  "verified": null
+ },
+ {
+  "name": "TechnipFMC",
+  "ats": "unknown",
+  "notes": "tenant guess returned 422; Gi Group posted a Technip purchasing role on InfoJobs",
+  "verified": null
+ },
+ {
+  "name": "Subsea7",
+  "ats": "unknown",
+  "notes": "careers.subsea7.com Jobs2Web; list rows not parseable via SSR (0 data-row); check by hand",
+  "verified": null
+ },
+ {
+  "name": "SBM Offshore",
+  "ats": "unknown",
+  "notes": "no ATS host found",
+  "verified": null
+ },
+ {
+  "name": "MODEC",
+  "ats": "unknown",
+  "notes": "modec.com/career has no job board link",
+  "verified": null
+ },
+ {
+  "name": "SLB",
+  "ats": "unknown",
+  "notes": "careers.slb.com Coveo (JS)",
+  "verified": null
+ },
+ {
+  "name": "Halliburton",
+  "ats": "unknown",
+  "notes": "SuccessFactors login flow; skipped",
+  "verified": null
+ },
+ {
+  "name": "TotalEnergies",
+  "ats": "unknown",
+  "notes": "jobs.totalenergies.com JS-rendered",
+  "verified": null
+ },
+ {
+  "name": "Zimmer Biomet",
+  "ats": "unknown",
+  "notes": "unknown",
+  "verified": null
+ },
+ {
+  "name": "TIM Brasil",
+  "ats": "unknown",
+  "notes": "ATS not identified",
+  "verified": null
+ },
+ {
+  "name": "iFood",
+  "ats": "unknown",
+  "notes": "ATS not identified",
+  "verified": null
+ },
+ {
+  "name": "Grupo OLX",
+  "ats": "unknown",
+  "notes": "unknown",
+  "verified": null
+ },
+ {
+  "name": "Amil",
+  "ats": "unknown",
+  "notes": "unknown",
+  "verified": null
+ },
+ {
+  "name": "Empregos.com.br (aggregator)",
+  "ats": "empregos",
+  "terms": [
+   "desenvolvedor-de-ia",
+   "inteligencia-artificial",
+   "ia-generativa",
+   "engenheiro-de-ia",
+   "agentes-de-ia",
+   "automacao-de-processos",
+   "analista-de-automacao",
+   "rpa",
+   "power-automate",
+   "copilot",
+   "supply-chain",
+   "suprimentos",
+   "analista-de-suprimentos",
+   "comprador",
+   "analista-de-compras",
+   "procurement",
+   "planejamento-de-demanda",
+   "analista-de-planejamento",
+   "gestao-de-estoque",
+   "coordenador-de-compras",
+   "analista-de-recrutamento",
+   "recrutador",
+   "assistente-executiva",
+   "analista-de-processos"
+  ],
+  "scopes": [
+   "rio",
+   "br"
+  ],
+  "notes": "empregos.com.br /vagas/<term>[-em-rio-de-janeiro-rj], page 1 only (pagination not served to curl); detail page fetched only for jobs that pass the filters. Apply = one click while signed in (adapters/empregos.py).",
+  "verified": true,
+  "verified_at": "2026-11-22",
+  "last_count": 642
+ }
+]

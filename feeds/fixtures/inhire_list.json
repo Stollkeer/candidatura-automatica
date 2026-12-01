@@ -1,0 +1,38 @@
+{
+ "tenantName": "Conta Azul",
+ "jobsPage": [
+  {
+   "careerPageId": "default",
+   "careerPageIds": [
+    "default"
+   ],
+   "displayName": " Analista de Onboarding | Customer Success",
+   "jobId": "1d94d33c-84a5-4ef0-aa2e-ec08178c938e",
+   "status": "published",
+   "workplaceType": "Hybrid",
+   "location": "Joinville, SC, BR"
+  },
+  {
+   "careerPageId": "default",
+   "careerPageIds": [
+    "default"
+   ],
+   "displayName": "AI Engineer BizTech - Vendas Parceiros",
+   "jobId": "f7b5fb15-1bee-4341-8bbb-49b4b98ce335",
+   "status": "published",
+   "workplaceType": "Remote",
+   "location": "BR"
+  },
+  {
+   "careerPageId": "default",
+   "careerPageIds": [
+    "default"
+   ],
+   "displayName": "Analista Senior de Estratégia - Pós Vendas",
+   "jobId": "ecbffcf3-8dff-4b53-8728-75dff5719db5",
+   "status": "published",
+   "workplaceType": "Remote",
+   "location": "BR"
+  }
+ ]
+}

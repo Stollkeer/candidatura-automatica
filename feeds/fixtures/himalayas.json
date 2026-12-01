@@ -1,0 +1,217 @@
+{
+ "comments": "Search results come 20 to a page. Pass ?page=2, ?page=3 and so on for more; there is no cursor on search. Cursor pagination (nextCursor) is only on /jobs/api, the browse feed. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+ "updatedAt": 1794936742,
+ "offset": 0,
+ "limit": 20,
+ "totalCount": 40,
+ "jobs": [
+  {
+   "title": "Procurement & Vendor Optimization Analyst",
+   "excerpt": "As a Procurement & Vendor Optimization Analyst, you will analyze procurement and vendor performance to drive cost savings and efficiency.",
+   "companyName": "RecargaPay",
+   "companySlug": "recargapay-com",
+   "companyLogo": "https://cdn-images.himalayas.app/afimd5ha5d0553db9128f2kqncp0",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Entry-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Brazil"
+   ],
+   "timezoneRestrictions": [
+    -5,
+    -4,
+    -3,
+    -2
+   ],
+   "categories": [
+    "Procurement-Analyst",
+    "Vendor-Optimization",
+    "Procurement",
+    "Analytics",
+    "Operations",
+    "Procurement-Operations-Analyst",
+    "Sourcing-And-Procurement-Analyst",
+    "Vendor-Procurement-Specialist",
+    "IT-Procurement-Analyst"
+   ],
+   "parentCategories": [
+    "Operations"
+   ],
+   "description": "<p>As a Procurement &amp; Vendor Optimization Analyst, you will analyze procurement and vendor performance to drive cost savings and efficiency. Working with autonomy, you will assess spend, optimize vendor relationships, and deliver insights that improve procurement value.</p><h3>Requirements</h3><ul>\n<li>Analyze procurement spend and vendor performance. </li>\n<li>Identify opportunities for cost savings and efficiency. </li>\n<li>Support vendor negotiations and optimization. </li>\n<li>Build reporting on procurement metrics. </li>\n<li>Partner with procurement and finance teams. </li>\n</ul><h3>REQUIREMENTS </h3><ul>\n<li>Bachelor's degree in Administration, Business, Economics, or related field. </li>\n<li>Prior experience in procurement or analytics. </li>\n<li>Strong analytical and spreadsheet skills. </li>\n<li>Knowledge of procurement processes. </li>\n</ul><h3>SOFT SKILLS </h3><ul>\n<li>Connects data to procurement decisions. </li>\n<li>Communicates insights clearly. </li>\n<li>Balances savings with vendor relationships. </li>\n<li>Drives optimization with ownership.</li>\n</ul><h3>Benefits</h3><ul>\n<li>Competitive and market-aligned salary.</li>\n<li>Remote work — wherever you are, you’re part of the team!</li>\n<li>Home office allowance through a monthly deposit in the <a href=\"https://himalayas.app/companies/recargapay-com\">RecargaPay</a> app.</li>\n<li>Health and dental plans with no co-pay.</li>\n<li>Life insurance.</li>\n<li>Flexible meal allowance (via Flash).</li>\n<li>TotalPass membership to take care of your health.</li>\n</ul><h3>Diversity &amp; Inclusion at <a href=\"https://himalayas.app/companies/recargapay-com\">RecargaPay</a>\n</h3><p>At <a href=\"https://himalayas.app/companies/recargapay-com\">RecargaPay</a>, you’ll have the freedom to be who you are because we believe that diverse perspectives and experiences make us more creative and stronger. Here, everyone is welcome to express themselves authentically. We value the richness of each journey and the multiple ways of seeing the world, without distinctions of gender, race, sexual orientation, age, religion, or any other characteristic that makes us unique.</p><h3>About the Use of Your Data</h3><p>By sharing your resume with us, you authorize the use of your data for analysis during the selection process and possibly for other opportunities within the <a href=\"https://himalayas.app/companies/recargapay-com\">RecargaPay</a> group. You can request the update or deletion of your information at any time, in accordance with LGPD (General Data Protection Law).</p><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1791218849,
+   "expiryDate": 1796402849,
+   "applicationLink": "https://himalayas.app/companies/recargapay-com/jobs/procurement-vendor-optimization-analyst?utm_source=api",
+   "guid": "https://himalayas.app/companies/recargapay-com/jobs/procurement-vendor-optimization-analyst"
+  },
+  {
+   "title": "Procurement Specialist - SOLENIS",
+   "excerpt": "Estamos procurando um(a) Procurement Specialist | Strategic Sourcing Specialist | Indirect Procurement Analyst | Comprador Estratégico (Remoto - Brasil) para atuar na área de Procurement & Strategic Sourcing, com foco em identificar oportunidades de redução de custos, desenvolver estratégias de compras e liderar projetos de sourcing para categorias indiretas na América do Norte.",
+   "companyName": "Michael Page | Enterprise Solutions",
+   "companySlug": "michael-page-enterprise-solutions",
+   "companyLogo": "https://cdn-images.himalayas.app/bndn418rnfnoraoieym9rjybi02v",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Brazil"
+   ],
+   "timezoneRestrictions": [
+    -5,
+    -4,
+    -3,
+    -2
+   ],
+   "categories": [
+    "Procurement-Specialist",
+    "Strategic-Sourcing-Specialist",
+    "Indirect-Procurement-Specialist",
+    "Strategic-Buyers"
+   ],
+   "parentCategories": [
+    "Logistics"
+   ],
+   "description": "<p>Estamos procurando um(a) Procurement Specialist | Strategic Sourcing Specialist | Indirect Procurement Analyst | Comprador Estratégico (Remoto - Brasil) para atuar na área de Procurement &amp; Strategic Sourcing, com foco em identificar oportunidades de redução de custos, desenvolver estratégias de compras e liderar projetos de sourcing para categorias indiretas na América do Norte.</p><p>Esta posição tem como missão contribuir diretamente para o alcance das metas de savings da companhia, apoiando decisões estratégicas por meio da análise de dados, gestão de fornecedores e forte interação com stakeholders globais.</p><p>Se você gosta de um ambiente internacional, colaborativo e orientado a resultados, e é um profissional analítico, proativo e com autonomia para tomada de decisão, seu lugar é aqui.</p><p>A vaga é para uma empresa global especializada em soluções químicas e tecnologias para tratamento de água e processos industriais.</p><li>Desenvolver e implementar estratégias de sourcing para categorias indiretas.</li><li>Realizar análises de gastos (spend analysis) para identificar oportunidades de redução de custos e melhorias de eficiência.</li><li>Conduzir negociações comerciais e contratuais com fornecedores.</li><li>Desenvolver e fortalecer relacionamentos com fornecedores estratégicos.</li><li>Liderar projetos de procurement com alto nível de autonomia.</li><li>Trabalhar em parceria com áreas internas para suportar iniciativas de negócio.</li><li>Monitorar indicadores e acompanhar resultados dos projetos de savings.</li><li>Apoiar iniciativas de melhoria contínua, processos e governança de compras.</li><br><li>Ensino superior completo em Administração, Engenharia, Supply Chain, Economia ou áreas correlatas.</li><li>Experiência em Procurement, Strategic Sourcing ou Compras Estratégicas.</li><li>Vivência com negociação e gestão de fornecedores.</li><li>Capacidade analítica para interpretação de dados e identificação de oportunidades.</li><li><strong>Inglês avançado ou fluente.</strong></li><li>Excel avançado.</li><br><h3>Informações adicionais</h3><h3>📍 Remoto (Brasil)</h3><p>🌎 Atuação com stakeholders e equipes internacionais.</p><p>🚀 Ambiente com elevado nível de autonomia e exposição global.</p><br><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1794450106,
+   "expiryDate": 1799634104,
+   "applicationLink": "https://himalayas.app/companies/michael-page-enterprise-solutions/jobs/procurement-specialist-solenis?utm_source=api",
+   "guid": "https://himalayas.app/companies/michael-page-enterprise-solutions/jobs/procurement-specialist-solenis"
+  },
+  {
+   "title": "Procurement Assistant / Colombia / LATAM",
+   "excerpt": "This is a remote position.  VELAIO is looking for a Procurement Assistant to support the daily operations of the IT Procurement and Vendor Management team of our client, a Canadian company in the services sector.",
+   "companyName": "VELAIO",
+   "companySlug": "velaio",
+   "companyLogo": "https://cdn-images.himalayas.app/sxn59eztibv8l2cyzrc75e0xgkpo",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Mid-level"
+   ],
+   "currency": "USD",
+   "locationRestrictions": [
+    "Anguilla",
+    "Antigua and Barbuda",
+    "Argentina",
+    "Aruba",
+    "Bahamas",
+    "Barbados",
+    "Belize",
+    "Bermuda",
+    "Bolivia",
+    "Bonaire, Sint Eustatius and Saba",
+    "Brazil",
+    "Cayman Islands",
+    "Chile",
+    "Colombia",
+    "Costa Rica",
+    "Cuba",
+    "Dominica",
+    "Dominican Republic",
+    "Ecuador",
+    "El Salvador",
+    "Falkland Islands (Malvinas)",
+    "Grenada",
+    "Guatemala",
+    "Guyana",
+    "Haiti",
+    "Honduras",
+    "Jamaica",
+    "Mexico",
+    "Montserrat",
+    "Nicaragua",
+    "Panama",
+    "Paraguay",
+    "Peru",
+    "Puerto Rico",
+    "Saint Kitts and Nevis",
+    "Saint Lucia",
+    "Saint Vincent and the Grenadines",
+    "South Georgia and the South Sandwich Islands",
+    "Suriname",
+    "Trinidad and Tobago",
+    "Turks and Caicos Islands",
+    "Uruguay",
+    "Venezuela",
+    "Virgin Islands, British",
+    "Virgin Islands, U.S."
+   ],
+   "timezoneRestrictions": [
+    -8,
+    -7,
+    -6,
+    -5,
+    -4,
+    -3,
+    -2
+   ],
+   "categories": [
+    "Procurement-Assistant",
+    "Procurement-Specialist",
+    "Purchasing-Assistant",
+    "Vendor-Management-Assistant",
+    "Supply-Chain-Coordinator"
+   ],
+   "parentCategories": [
+    "Logistics"
+   ],
+   "description": "<h3>This is a remote position.</h3><div>\n<a href=\"https://himalayas.app/companies/velaio\">VELAIO</a> is looking for a Procurement Assistant to support the daily operations of the IT Procurement and Vendor Management team of our client, a Canadian company in the services sector. The successful candidate will be responsible for processing purchasing transactions, coordinating with suppliers and the client's internal stakeholders, maintaining procurement records, and supporting reporting and sourcing activities. We are looking for someone with strong organizational skills, excellent attention to detail, and the ability to manage multiple priorities in a fast-paced environment.<h3>Key Responsibilities</h3>\n<ul>\n<li>Prepare and process purchase requisitions and purchase orders in JD Edwards (JDE), ensuring accuracy and compliance with purchasing policies and approval requirements.</li>\n<li>Review purchase requests and supporting documentation for completeness, including vendor details, pricing, quantities, currency, and billing information.</li>\n<li>Obtain supplier quotations and prepare comparisons to support purchasing decisions.</li>\n<li>Track purchase orders, order confirmations, delivery schedules, and outstanding items, following up with suppliers and the client's internal stakeholders as required.</li>\n<li>Coordinate vendor onboarding and updates by collecting required documentation and supporting the vendor setup process.</li>\n<li>Work with Accounts Payable, suppliers, and the client's internal teams to resolve invoice discrepancies, receiving issues, and purchase order inquiries.</li>\n<li>Maintain accurate vendor records, procurement files, contract information, and renewal trackers.</li>\n<li>Monitor procurement requests, respond to inquiries, and escalate issues requiring further review.</li>\n<li>Support process improvements and maintain complete, organized records for reporting and audit purposes.</li>\n</ul>\n<h3><b>Coming from a related field?</b></h3>\n<p><b>We also welcome applications from professionals with a background in business administration, international trade, logistics or supply chain, or accounts payable, provided they have performed purchasing functions and meet the required experience and knowledge. Previous job titles may vary; what we assess is real hands-on procurement experience. Please note that English proficiency does not substitute for the required purchasing experience.</b></p>\n<h3><b>Search Coverage</b></h3>\n<p><b>This search covers all of Latin America, with a preference for candidates based in <b>Colombia</b> .</b></p>\n<h3><b>Apply</b></h3>\n<div><b>If you meet the profile and want to join an international client project through <a href=\"https://himalayas.app/companies/velaio\">VELAIO</a>, send us your resume. We will review every application carefully and contact the candidates who move forward in the process.<br><h3>Requirements</h3>\n<ul>\n<li>Minimum of 3–4 years of experience in procurement, purchasing, or procurement administration.</li>\n<li>Diploma or degree in business administration, supply chain management, procurement, or a related discipline, or an equivalent combination of education and experience.</li>\n<li>Working knowledge of the procure-to-pay process, including vendor onboarding, purchase requisitions, purchase orders, receiving, and invoice matching.</li>\n<li>Working knowledge of ERP systems and Accounts Payable (AP) automation tools.</li>\n<li>Advanced proficiency in Microsoft Excel.</li>\n<li>Proficiency in Microsoft Outlook, Teams, Word, and SharePoint.</li>\n<li>Strong written and verbal English communication skills, with the ability to communicate professionally with suppliers and the client's internal stakeholders. Day-to-day communication in this role is in English.</li>\n</ul>\n<h3>Skills and Competencies</h3>\n<ul>\n<li>Strong Excel skills, including the ability to organize, analyze, and reconcile purchasing data and maintain accurate reports and trackers.</li>\n<li>Excellent attention to detail, with a consistent approach to checking pricing, quantities, vendor information, and supporting documentation.</li>\n<li>Highly organized, with the ability to manage multiple requests, maintain complete records, track outstanding actions, and meet deadlines.</li>\n<li>Sound judgment when identifying discrepancies, resolving routine issues, and escalating concerns.</li>\n<li>Ability to work independently and effectively with different stakeholders, including IT teams, Finance, Accounts Payable, business requestors, and suppliers.</li>\n<li>Professionalism and discretion when handling confidential business and supplier information.</li>\n<li>Commitment to following established procedures and maintaining accurate documentation.</li>\n</ul>\n<h3>Preferred Qualifications</h3>\n<ul>\n<li>Previous procurement experience within an IT environment.</li>\n<li>Previous experience using JD Edwards (JDE) for purchasing transactions and reporting.</li>\n<li>Familiarity with IT hardware, software licensing, subscriptions, maintenance renewals, and professional services.</li>\n<li>Experience supporting multiple business entities and processing transactions in different currencies.</li>\n<li>Experience working with international suppliers and geographically distributed teams.</li>\n</ul>\n<br></b></div>\n</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1794013670,
+   "expiryDate": 1799197670,
+   "applicationLink": "https://himalayas.app/companies/velaio/jobs/procurement-assistant-colombia-latam?utm_source=api",
+   "guid": "https://himalayas.app/companies/velaio/jobs/procurement-assistant-colombia-latam"
+  },
+  {
+   "title": "Chemical Procurement Specialist",
+   "excerpt": "About Valdera: At Valdera, we empower innovators to turn ideas into reality by transforming how manufacturers source materials.",
+   "companyName": "Valdera",
+   "companySlug": "valdera",
+   "companyLogo": "https://cdn-images.himalayas.app/48rpl2ma4n7qv3ad2jrh5fpyqi1j",
+   "employmentType": "Full Time",
+   "minSalary": null,
+   "maxSalary": null,
+   "salaryPeriod": "annual",
+   "seniority": [
+    "Senior"
+   ],
+   "currency": null,
+   "locationRestrictions": [
+    "Brazil"
+   ],
+   "timezoneRestrictions": [
+    -5,
+    -4,
+    -3,
+    -2
+   ],
+   "categories": [
+    "Procurement",
+    "Strategic-Sourcing",
+    "Chemical-Procurement",
+    "Purchasing",
+    "Supply-Chain-Management",
+    "Chemicals-Procurement",
+    "Procurement-Specialist"
+   ],
+   "parentCategories": [
+    "Logistics"
+   ],
+   "description": "<h3>About <a href=\"https://himalayas.app/companies/valdera\">Valdera</a>:</h3><div>At <a href=\"https://himalayas.app/companies/valdera\">Valdera</a>, we empower innovators to turn ideas into reality by transforming how manufacturers source materials. We make it effortless for companies to find the best materials and suppliers for their needs, enabling them to build high-quality products at scale and deliver them to millions of consumers worldwide. </div><div>We are a team of ambitious, results-driven individuals with a proven track record of working with Fortune 500 industrial manufacturers, beauty brands, and chemical companies. We are a fast-growing company that hires talented, hardworking people who excel in high-performance environments and want to grow their careers quickly. </div><div>Our culture is built for exceptional individuals to take on meaningful challenges, collaborate with the top minds in our industry, and see the direct impact of their work. If you’re looking for a fast-paced environment where your ideas will drive real change, <a href=\"https://himalayas.app/companies/valdera\">Valdera</a> is the place for you. </div><div>Join us, and let’s shape the future of manufacturing together. </div><h3>Role Description:</h3><div>We are hiring a<strong> Chemicals Procurement Specialist</strong> to lead the engagement with specialty chemical and raw material suppliers and to deliver exceptional outcomes for the buyers on <a href=\"https://himalayas.app/companies/valdera\">Valdera</a>’s procurement platform.  </div><div>Suppliers play a critical role at <a href=\"https://himalayas.app/companies/valdera\">Valdera</a>. When a buyer launches a request, they expect high-quality quotes. Delivering that quality depends on identifying the right suppliers—and on our ability to motivate their active participation on <a href=\"https://himalayas.app/companies/valdera\">Valdera</a>’s procurement platform.  This requires a strong understanding of chemical markets and a proactive approach towards supplier outreach.  </div><div>You will take ownership of supplier engagement, including the simultaneous management of multiple buyer-initiated Requests for Quotes (RFQs). You’re energized by applying your expertise in chemicals, conducting in-depth supply market assessments, and confidently engaging with suppliers across the globe. As a customer-obsessed professional, you are dedicated to delivering exceptional outcomes for our buyers. </div><h3>Role Responsibilities:</h3><ul>\n<li>Own and manage a high volume of Request for Quotes (RFQs) for buyers, ensuring timely delivery of multiple high-quality quotes for each requested material </li>\n<li>Assess supplier landscape to identify and select appropriate suppliers for requested materials  </li>\n<li>Engage with new suppliers to confirm material availability and secure competitive quotes  </li>\n<li>Facilitate communication between suppliers and buyers regarding product specifications, samples and delivery terms  </li>\n<li>Validate the quality and accuracy of quotes and supplier-submitted data  </li>\n<li>Build and maintain strong relationships with existing suppliers already active on the <a href=\"https://himalayas.app/companies/valdera\">Valdera</a> platform  </li>\n<li>Onboard new suppliers onto the <a href=\"https://himalayas.app/companies/valdera\">Valdera</a> platform ensuring a smooth and frictionless integration experience </li>\n<li>Maintain thorough documentation of product availability, supplier communication and sourcing activity </li>\n</ul><h3>Experience &amp; Qualifications:</h3><ul>\n<li>5+ years of experience in the chemical industry  </li>\n<li>Bachelor’s degree in chemistry, chemical engineering, or natural science  </li>\n<li>5+ years of experience in sourcing, technical sales, business development, partnership, or management consulting  </li>\n<li>Demonstrated ability to conduct supply market assessments and identify suppliers for specific chemicals / raw materials  </li>\n<li>Extensive knowledge of chemicals / raw materials and relevant technical expertise in reviewing RFQs (TDS, SDS, COA, etc.).  </li>\n<li>Ability to identify alternate or offset materials by reviewing technical documentation and product chemistry. </li>\n<li>Experience in establishing and managing strong supplier relationships </li>\n<li>Strong interpersonal and communication skills to build trust and rapport with suppliers </li>\n<li>Capable of creating structured plans, tracking steps, and managing multiple priorities effectively</li>\n</ul><h3>Salary Range:</h3><div>Salary ranges are determined by multiple factors, including the labor market, market compensation bands, internal parity, and budget considerations. The final offer will be based on the candidate’s individual skills, qualifications, location, and experience relative to the requirements of the role.</div><h3>Benefits: </h3><div>\n<a href=\"https://himalayas.app/companies/valdera\">Valdera</a> offers generous benefits to employees. You will be provided a more detailed breakdown of your options prior to joining <a href=\"https://himalayas.app/companies/valdera\">Valdera</a>.</div><h3>Equal Opportunity Employer Statement:</h3><div>\n<a href=\"https://himalayas.app/companies/valdera\">Valdera</a> is an equal-opportunity employer committed to building a diverse and inclusive team. We welcome applicants of all backgrounds and celebrate a culture that values varied perspectives, skills, and experiences. We are dedicated to maintaining a workplace free from discrimination, where everyone feels valued, respected, and empowered to contribute.</div><p>Originally posted on <a href=\"https://himalayas.app\">Himalayas</a></p>",
+   "pubDate": 1793293615,
+   "expiryDate": 1798477615,
+   "applicationLink": "https://himalayas.app/companies/valdera/jobs/chemical-procurement-specialist-4117978894?utm_source=api",
+   "guid": "https://himalayas.app/companies/valdera/jobs/chemical-procurement-specialist-4117978894"
+  }
+ ]
+}

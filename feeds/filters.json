@@ -1,0 +1,50 @@
+{
+  "_comment": "All values are case-insensitive regexes. Tracks are matched against the TITLE only, in the order listed (first match wins).",
+  "tracks": {
+    "procurement": [
+      "\\bcompras?\\b", "\\bcomprador(a)?\\b", "suprimentos?", "procurement", "purchasing", "\\bbuyer\\b", "\\bsourcing\\b(?!.*recruit)",
+      "supply chain", "cadeia de (suprimentos|abastecimento)", "demand planning", "planejamento de demanda", "\\bs&op\\b",
+      "log[ií]stic", "abastecimento", "\\bsupplier\\b", "fornecedores", "\\bcontratos?\\b.*(compras|suprimentos)"
+    ],
+    "recruiting": [
+      "recrutador(a)?", "recrutamento", "recruiter", "recruiting", "talent acquisition", "aquisi[cç][aã]o de talentos",
+      "\\bsourcer\\b", "talent sourc", "\\bRH\\b", "recursos humanos", "\\bpeople (partner|operations|ops)\\b", "sele[cç][aã]o",
+      "\\bR&S\\b", "\\bhr (generalist|business partner|assistant|analyst|coordinator)\\b", "business partner de rh"
+    ],
+    "assistant": [
+      "executive assistant", "assistente executiv", "chief of staff", "secret[aá]ri", "executive support",
+      "personal assistant", "assistente de (diretoria|presid[eê]ncia|dire[cç][aã]o)", "executive operations"
+    ],
+    "data_ai": [
+      "\\bdados\\b", "\\bdata\\b", "\\bBI\\b", "business intelligence", "analytics", "\\bIA\\b", "\\bAI\\b", "intelig[eê]ncia artificial",
+      "automa[cç][aã]o", "automation", "\\bprocessos?\\b", "\\bprocess(es)?\\b", "melhoria cont[ií]nua", "continuous improvement",
+      "\\boperations?\\b", "\\boperaç(ão|ões)\\b", "\\bopera[cç][oõa]", "\\boperacional\\b", "power bi", "\\bexcel\\b", "\\bprojetos?\\b.*(processos|dados)"
+    ]
+  },
+  "exclude_title": [
+    "est[aá]gio", "estagi[aá]ri", "\\bintern\\b", "internship", "\\btrainee\\b", "aprendiz",
+    "\\bengenheir[oa]\\b(?!.*(dados|data|automa|ia\\b|ai\\b|processos))", "\\b(mechanical|electrical|civil|subsea|structural|petroleum|drilling|piping|process|field|reservoir|completions?) engineer",
+    "software (engineer|developer|architect)", "desenvolvedor", "\\bdeveloper\\b", "full[ -]?stack", "back[ -]?end", "front[ -]?end",
+    "\\bdevops\\b", "\\bsre\\b", "machine learning engineer", "\\bdata (engineer|scientist)\\b(?=.*(senior|sr|staff|principal|lead))",
+    "\\b(diretor|director|vice[- ]president|vp|head of|gerente executivo|superintendente)\\b",
+    "\\b(motorista|auxiliar de|operador de|t[eé]cnico de|soldador|mec[aâ]nico|eletricista|vendedor|sales (representative|executive)|account executive)\\b"
+  ],
+  "exclude_description": [
+    "\\b(8|9|10|11|12|15)\\s*\\+\\s*(anos|years|yrs)", "\\b(8|9|10|11|12|15)\\s*(anos|years|yrs)\\s*(ou mais|or more|de experi|of (relevant |professional |work )?experience|\\+)",
+    "mais de\\s*(8|9|10|11|12|15)\\s*anos", "(minimum|at least|min\\.?)\\s*(of\\s*)?(8|9|10|12)\\s*(years|yrs)",
+    "\\bCREA\\b", "registro no (CREA|conselho)"
+  ],
+  "exclude_company": [],
+  "us_only_description": [
+    "(must|need to|required to) (be|reside|live|work)[^.]{0,40}(in the )?(u\\.?s\\.?a?\\b|united states|canada|\\buk\\b|united kingdom|europe)",
+    "authori[sz]ed to work in the (u\\.?s|united states|uk|eu|european)",
+    "(us|u\\.s\\.|united states)[ -](based|only|residents? only)", "no visa sponsorship", "right to work in the (uk|eu|us)",
+    "work authori[sz]ation (in|for) the (us|u\\.s\\.|united states|uk|eu)"
+  ],
+  "rio_pattern": "rio de janeiro|\\brio\\b(?! (grande|branco|preto|verde|claro|negro|das ostras|bonito))|\\bRJ\\b|BR-RJ|\\bcentro\\b.*\\brj\\b",
+  "other_rj_cities": "maca[eé]|niter[oó]i|nova igua[cç]u|duque de caxias|campos dos goytacazes|petr[oó]polis|volta redonda|resende|angra dos reis|cabo frio|itabora[ií]|s[aã]o gon[cç]alo|rio das ostras|mag[eé]\\b|itagua[ií]|serop[eé]dica|barra mansa|a[cç]u\\b|s[aã]o jo[aã]o da barra|b[uú]zios|teres[oó]polis|nova friburgo|maric[aá]|paracambi|belford roxo|s[aã]o jo[aã]o de meriti|nil[oó]polis|queimados|japeri|mesquita|carmo\\b|sapucaia|tr[eê]s rios|vassouras|itaperuna|arraial do cabo|quissam[aã]|mangaratiba|paraty",
+  "remote_region_ok": "brazil|brasil|\\bBR\\b|latam|latin america|am[eé]rica latina|americas|south america|worldwide|anywhere|global(ly)?\\b|world[- ]?wide|any location|todo o brasil|todo brasil",
+  "remote_region_bad": "united states|\\busa?\\b|u\\.s\\.|america\\b(?!s)|canada|united kingdom|\\buk\\b|england|europe|\\beu\\b|emea|germany|france|spain|portugal|italy|netherlands|ireland|poland|romania|india|philippines|pakistan|bangladesh|nigeria|kenya|south africa|egypt|australia|new zealand|singapore|china|japan|mexico|colombia|argentina|chile|peru|costa rica|uruguay|apac|asia|middle east|dubai|uae|turkey|israel|ukraine|lithuania|bulgaria|serbia|egito|estados unidos",
+  "brazil_places": "s[aã]o paulo|\\bSP\\b|belo horizonte|\\bMG\\b|curitiba|\\bPR\\b|porto alegre|\\bRS\\b|bras[ií]lia|\\bDF\\b|salvador|\\bBA\\b|recife|\\bPE\\b|fortaleza|\\bCE\\b|campinas|florian[oó]polis|\\bSC\\b|goi[aâ]nia|\\bGO\\b|manaus|bel[eé]m|vit[oó]ria|\\bES\\b|rio de janeiro|\\bRJ\\b|joinville|londrina|ribeir[aã]o preto|uberl[aâ]ndia|santos|barueri|osasco|\\bSE\\b|\\bAL\\b|\\bPB\\b|\\bRN\\b|\\bMA\\b|\\bPA\\b|\\bMT\\b|\\bMS\\b|\\bTO\\b|\\bPI\\b|\\bAM\\b|\\bAC\\b|\\bRO\\b|\\bRR\\b|\\bAP\\b",
+  "remote_noise": "\\b(remote|remoto|remota|home ?office|hybrid|h[ií]brido|on-?site|presencial|full[- ]?time|work from home|teletrabalho|trabalho a dist[aâ]ncia|trabalho remoto|only|based|in|within|from|or|and|e|ou|de|do|da|no|na|em|the|a|-|\\|)\\b"
+}

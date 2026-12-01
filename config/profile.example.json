@@ -1,0 +1,54 @@
+{
+  "_help": "Copy to config/profile.json and replace every value. The agent fills this from the candidate's Ficha de Candidatura + CV, then asks the candidate for whatever is missing. Never put the CPF or any password here (CPF goes in the AP_CPF env var at run time; passwords go to Windows Credential Manager via keyring).",
+
+  "first": "Maria",
+  "last": "Exemplo da Silva",
+  "email": "maria.exemplo@gmail.com",
+  "login_email": "maria.exemplo@gmail.com",
+  "phone_intl": "+55 21 99999-0000",
+  "birth": "15/03/1995",
+  "cep": "20000-000",
+  "street": "Rua Exemplo",
+  "number": "100",
+  "complement": "Apto 201",
+  "district": "Centro",
+  "city": "Rio de Janeiro",
+  "state": "Rio de Janeiro",
+  "uf": "RJ",
+  "linkedin": "https://www.linkedin.com/in/maria-exemplo",
+  "github": "",
+
+  "resume": {"pt": "cv/output/Curriculo Maria Exemplo.pdf", "en": "cv/output/Resume Maria Exemplo.pdf"},
+  "resume_alt": null,
+
+  "title": {"pt": "Analista de Compras", "en": "Purchasing Analyst"},
+  "company": {"pt": "Empresa Atual Ltda", "en": "Empresa Atual Ltda"},
+  "about": {
+    "pt": "Two or three plain sentences about the candidate, in Portuguese, from facts only.",
+    "en": "The same in English."
+  },
+
+  "salary": {"clt": 5000, "pj": 6500, "usd_month": 1500},
+  "last_salary": 4000,
+  "last_salary_text": {
+    "pt": "Último salário: R$ 4.000 por mês, com plano de saúde e vale-refeição.",
+    "en": "Last salary: R$ 4,000 a month, with health insurance and meal allowance."
+  },
+
+  "languages": {"portuguese": "native", "english": "b2", "spanish": "a2"},
+  "education": [
+    {"level": "bachelor", "status": "finished", "course_pt": "Bacharelado em Administração", "course_en": "B.A. in Business Administration",
+     "institution": "Universidade Exemplo (UEX)", "start": "01/01/2014", "end": "31/12/2018", "city": "Rio de Janeiro - RJ",
+     "field_regex": "administracao|business|gestao|management"}
+  ],
+
+  "years_default": 3,
+  "strong_skills_regex": "compras|purchas|suprimentos|supply|excel|negocia|fornecedor|supplier|erp|sap",
+  "pronoun_choose": [],
+  "relocate": false,
+  "onsite_no_regex": "sao paulo|\\bsp\\b|curitiba|belo horizonte|porto alegre|campinas|brasilia",
+  "cnh": false,
+  "gov": null,
+
+  "location_text": {"pt": "Centro, Rio de Janeiro (RJ), Brasil", "en": "Rio de Janeiro, RJ, Brazil"}
+}

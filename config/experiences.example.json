@@ -1,0 +1,15 @@
+{
+  "_help": "Copy to config/experiences.json. Newest job first. Same jobs, same order in 'pt' and 'en'. Dates dd/mm/yyyy; 'fim': null = current job. 'desc' is the full description pasted into ATS experience fields (3-6 plain sentences, facts and numbers, no buzzwords).",
+  "pt": [
+    {"empresa": "Empresa Atual Ltda", "cargo": "Analista de Compras", "inicio": "01/03/2022", "fim": null,
+     "desc": "Compras de materiais indiretos para três unidades. Negociei contratos anuais com 40 fornecedores e reduzi o custo médio em 8% em 2024. Mantive o cadastro e os pedidos no SAP MM."},
+    {"empresa": "Empresa Anterior S.A.", "cargo": "Assistente de Suprimentos", "inicio": "01/02/2019", "fim": "28/02/2022",
+     "desc": "Cotações, emissão de pedidos e acompanhamento de entregas para a área de manutenção."}
+  ],
+  "en": [
+    {"empresa": "Empresa Atual Ltda", "cargo": "Purchasing Analyst", "inicio": "01/03/2022", "fim": null,
+     "desc": "Indirect purchasing for three sites. Negotiated annual contracts with 40 suppliers and cut the average cost by 8% in 2024. Kept supplier records and purchase orders in SAP MM."},
+    {"empresa": "Empresa Anterior S.A.", "cargo": "Procurement Assistant", "inicio": "01/02/2019", "fim": "28/02/2022",
+     "desc": "Quotes, purchase orders and delivery follow-up for the maintenance department."}
+  ]
+}
